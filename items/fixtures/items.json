@@ -1,0 +1,23 @@
+[
+  {"model": "items.item", "pk": 1, "fields": {"name": "T-Shirt Fred Perry", "description": "Classic cotton tee with embroidered laurel logo", "price": "49.99", "sizes": [1,2,3], "is_available": true}},
+  {"model": "items.item", "pk": 2, "fields": {"name": "Nike ACG Cargo Pants", "description": "Water-resistant outdoor pants with multiple pockets", "price": "129.50", "sizes": [2,3,4], "is_available": true}},
+  {"model": "items.item", "pk": 3, "fields": {"name": "Carhartt Hoodie", "description": "Heavyweight hoodie with kangaroo pocket", "price": "89.00", "sizes": [2,3,4], "is_available": true}},
+  {"model": "items.item", "pk": 4, "fields": {"name": "Adidas Running Shorts", "description": "Lightweight shorts for running", "price": "35.00", "sizes": [1,2,3], "is_available": true}},
+  {"model": "items.item", "pk": 5, "fields": {"name": "Puma Sweatshirt", "description": "Soft cotton sweatshirt with logo", "price": "60.00", "sizes": [2,3,4], "is_available": true}},
+  {"model": "items.item", "pk": 6, "fields": {"name": "North Face Jacket", "description": "Insulated jacket for winter", "price": "199.99", "sizes": [2,3,4], "is_available": true}},
+  {"model": "items.item", "pk": 7, "fields": {"name": "Levi's Jeans", "description": "Classic straight fit jeans", "price": "79.99", "sizes": [2,3], "is_available": true}},
+  {"model": "items.item", "pk": 8, "fields": {"name": "Under Armour Tank Top", "description": "Breathable workout tank top", "price": "29.99", "sizes": [1,2,3], "is_available": true}},
+  {"model": "items.item", "pk": 9, "fields": {"name": "Columbia Rain Jacket", "description": "Waterproof lightweight jacket", "price": "119.99", "sizes": [2,3,4], "is_available": true}},
+  {"model": "items.item", "pk": 10, "fields": {"name": "Champion Hoodie", "description": "Soft fleece hoodie with logo", "price": "55.00", "sizes": [1,2,3,4], "is_available": true}},
+  {"model": "items.item", "pk": 11, "fields": {"name": "Reebok Shorts", "description": "Training shorts for gym", "price": "32.50", "sizes": [1,2,3], "is_available": true}},
+  {"model": "items.item", "pk": 12, "fields": {"name": "Fila Polo Shirt", "description": "Casual cotton polo shirt", "price": "45.00", "sizes": [2,3,4], "is_available": true}},
+  {"model": "items.item", "pk": 13, "fields": {"name": "H&M Jeans Jacket", "description": "Denim jacket with buttons", "price": "70.00", "sizes": [1,2,3,4], "is_available": true}},
+  {"model": "items.item", "pk": 14, "fields": {"name": "Nike Hoodie", "description": "Comfortable hoodie with logo", "price": "65.00", "sizes": [2,3,4], "is_available": true}},
+  {"model": "items.item", "pk": 15, "fields": {"name": "Adidas Hoodie", "description": "Classic fleece hoodie", "price": "60.00", "sizes": [2,3,4], "is_available": true}},
+  {"model": "items.item", "pk": 16, "fields": {"name": "Puma Joggers", "description": "Comfortable sweatpants", "price": "50.00", "sizes": [1,2,3,4], "is_available": true}},
+  {"model": "items.item", "pk": 17, "fields": {"photo": "items/the.jpg","name": "The North Face Vest", "description": "Insulated vest for layering", "price": "120.00", "sizes": [2,3,4], "is_available": true}},
+  {"model": "items.item", "pk": 18, "fields": {"name": "Levi's Slim Jeans", "description": "Slim fit denim jeans", "price": "85.00", "sizes": [2,3], "is_available": true}},
+  {"model": "items.item", "pk": 19, "fields": {"name": "Reebok T-Shirt", "description": "Sports cotton T-shirt", "price": "35.00", "sizes": [1,2,3,4], "is_available": true}},
+  {"model": "items.item", "pk": 20, "fields": {"name": "H&M Hoodie", "description": "Casual hoodie with print", "price": "50.00", "sizes": [1,2,3,4], "is_available": true}}
+]
+  

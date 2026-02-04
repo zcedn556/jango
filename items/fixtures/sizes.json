@@ -1,0 +1,6 @@
+[
+  {"model": "items.size", "pk": 1, "fields": {"name": "S"}},
+  {"model": "items.size", "pk": 2, "fields": {"name": "M"}},
+  {"model": "items.size", "pk": 3, "fields": {"name": "L"}},
+  {"model": "items.size", "pk": 4, "fields": {"name": "XL"}}
+]

@@ -1,0 +1,29 @@
+{% extends "admin/login.html" %}
+{% block content %}
+
+<div class="custom-login-wrapper">
+
+    <header class="login-header">
+        <h1>Admin Panel</h1>
+        <p>Secure access only</p>
+    </header>
+
+    {{ block.super }}
+
+    <section class="extra-fields">
+        <div class="field">
+            {{ form.tenant_identifier.label_tag }}
+            {{ form.tenant_identifier }}
+        </div>
+    </section>
+
+    {% if form.errors %}
+        <section class="login-errors">
+            <p>Please correct the error below:</p>
+            {{ form.errors }}
+        </section>
+    {% endif %}
+
+</div>
+
+{% endblock %}

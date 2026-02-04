@@ -1,0 +1,41 @@
+{% extends "layout.html" %}
+{% load static %}
+
+{% block content %}
+<div class="container mt-5">
+    <div class="row">
+        <div class="col-md-6">
+            {% if item.photo %}
+                <img src="{{ item.photo.url }}" class="img-fluid rounded" alt="{{ item.name }}">
+            {% else %}
+                <img src="{% static 'no-image.png' %}" class="img-fluid rounded" alt="No Image">
+            {% endif %}
+        </div>
+        <div class="col-md-6">
+            <h2>{{ item.name }}</h2>
+            <p class="text-muted">{{ item.description }}</p>
+            <p class="h4">{{ item.price }} ₴</p>
+
+            <div class="mb-3">
+                <strong>Sizes:</strong>
+                {% for size in item.sizes.all %}
+                    <span class="badge bg-secondary">{{ size.name }}</span>
+                {% endfor %}
+            </div>
+
+            {% if item.is_available %}
+                <span class="badge bg-success mb-3">In Stock</span>
+            {% else %}
+                <span class="badge bg-danger mb-3">Out of Stock</span>
+            {% endif %}
+
+            {% if item.is_available %}
+                <a href="{% url 'cart:add' item.id %}" class="btn btn-primary">
+                    Add to Cart
+                </a>
+            {% endif %}
+            <a href="{% url 'home:home' %}" class="btn btn-outline-secondary">Back to Products</a>
+        </div>
+    </div>
+</div>
+{% endblock %}
